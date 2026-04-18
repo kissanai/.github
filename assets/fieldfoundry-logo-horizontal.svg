@@ -1,0 +1,22 @@
+<svg width="880" height="190" viewBox="0 0 880 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(24 24) scale(0.5)">
+  <rect x="28" y="28" width="200" height="200" rx="30" fill="#FBFAF6" stroke="#24382D" stroke-width="4"/>
+  <rect x="44" y="44" width="47" height="47" rx="12" fill="none" stroke="#D9E0D7" stroke-width="3"/>
+  <rect x="104.5" y="44" width="47" height="47" rx="12" fill="none" stroke="#D9E0D7" stroke-width="3"/>
+  <rect x="165" y="44" width="47" height="47" rx="12" fill="none" stroke="#D9E0D7" stroke-width="3"/>
+  <rect x="44" y="104.5" width="47" height="47" rx="12" fill="none" stroke="#D9E0D7" stroke-width="3"/>
+  <rect x="104.5" y="104.5" width="47" height="47" rx="12" fill="#DDE6DE" stroke="#42634E" stroke-width="4"/>
+  <rect x="165" y="104.5" width="47" height="47" rx="12" fill="none" stroke="#D9E0D7" stroke-width="3"/>
+  <rect x="44" y="165" width="47" height="47" rx="12" fill="none" stroke="#D9E0D7" stroke-width="3"/>
+  <rect x="104.5" y="165" width="47" height="47" rx="12" fill="none" stroke="#D9E0D7" stroke-width="3"/>
+  <rect x="165" y="165" width="47" height="47" rx="12" fill="none" stroke="#D9E0D7" stroke-width="3"/>
+  <path d="M165 90L181 74" stroke="#C8D0C6" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M62 197L104 155" stroke="#C8D0C6" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M128 116L140 128L128 140L116 128L128 116Z" fill="#F3F5F0" stroke="#24382D" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M128 114V142" stroke="#24382D" stroke-width="2"/>
+  <path d="M128 128L120 120" stroke="#24382D" stroke-width="2" stroke-linecap="round"/>
+  <path d="M128 132L136 124" stroke="#24382D" stroke-width="2" stroke-linecap="round"/>
+</g>
+
+  <text x="170" y="84" fill="#24382D" font-size="70" font-family="Avenir Next, SF Pro Display, Helvetica, Arial, sans-serif" font-weight="700" dominant-baseline="middle">FieldFoundry</text>
+</svg>
